@@ -68,7 +68,7 @@
     // Comma-separated. Rooms, assets and login take requests from these origins only. A deploy from CI
     // replaces them with the production origins, from the secret of the same name (see
     // https://xelltis.github.io/udonarium_axe_backend/operate/auto-deploy).
-    "ACCESS_CONTROL_ALLOW_ORIGIN": "http://localhost:4200",
+    "ACCESS_CONTROL_ALLOW_ORIGIN": "https://dcraftwork.sakura.ne.jp/",    
     // How long after the last person leaves a room it is deleted.
     "ROOM_RETENTION_HOURS": "24",
     // DISCORD_CLIENT_ID, DISCORD_CLIENT_SECRET and SESSION_SECRET are set as secrets (see
